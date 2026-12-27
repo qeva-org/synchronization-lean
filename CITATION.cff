@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this version if you use the formalization."
+title: "Lean proofs for Synchronization with a commutative binary operation and a single transposition"
+type: software
+authors:
+  - family-names: Methawisal
+    given-names: Pakin
+    affiliation: "Mahidol University International College, Mahidol University"
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/qeva-org/synchronization-lean"
+abstract: >-
+  Lean 4.29.1 proofs of the exact minimum height and expanded leaf count for a family
+  of synchronizing tree automata. Includes the padded family, a semantic reduction
+  from tree automata intersection, bounds for shared descriptions, and finite tests.
+  The external hardness theorem and the computational resource analysis are outside
+  the formalization. ChatGPT and Codex generated the Lean development and helped
+  develop and review the mathematics.
+keywords:
+  - Lean 4
+  - tree automata
+  - synchronization
+  - formal verification
